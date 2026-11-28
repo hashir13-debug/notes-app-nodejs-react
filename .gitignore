@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+
+# Build & Coverage
+dist/
+build/
+coverage/
+.nyc_output/
+
+# Environment & Logs
+.env
+.env.local
+*.log
+logs/
+
+# SonarQube
+.scannerwork/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
